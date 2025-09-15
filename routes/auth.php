@@ -72,7 +72,7 @@ Route::middleware('auth')->group(function () {
 
     Route::prefix('usuarios')->group(function () {
         Route::get('', [UsersController::class, 'usuarios'])->name('usuarios.index');
-        Route::delete('deletar/{id}', [UsersController::class, 'deletar'])->name('usuarios.deletar');
+        Route::delete('deletar/{id}', [UsersController::class, 'deleteUser'])->name('usuarios.deletar');
         Route::post('set-admin/{id}', [UsersController::class, 'setAdmin'])->name('usuarios.setar-admin');
     });
 
